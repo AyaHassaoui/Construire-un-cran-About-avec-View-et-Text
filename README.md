@@ -60,9 +60,10 @@ Puis ouvrir l’application avec :
 
 ## 🖼️ Démonstration
 
-*(Captures d’écran du TP)* <img width="1918" height="954" alt="Lab2 1" src="https://github.com/user-attachments/assets/6c8c47a2-7f70-4f1b-b1c1-2ef82e5159e2" />
+<img width="1301" height="707" alt="image" src="https://github.com/user-attachments/assets/6049ca00-8d62-4a6c-9a1d-5138918cd454" />
 
-<img width="1912" height="952" alt="Lab2 2" src="https://github.com/user-attachments/assets/55aa1b08-8b3a-4ea7-9641-c0ac998ada39" />
+<img width="1306" height="705" alt="image" src="https://github.com/user-attachments/assets/fe246536-9c18-4a05-a48e-c3b64e14bd1c" />
+
 
 ---
 
@@ -72,3 +73,4 @@ Puis ouvrir l’application avec :
 * **Encadré par :** Pr. Mohamed Lechgar
 
 ---
+
